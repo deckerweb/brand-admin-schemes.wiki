@@ -8,7 +8,7 @@ Antworten zu den Funktionen der aktuellen Version.
 
 ### Wie wähle ich eine Site-Editor-, Elementor- oder Oxygen-Classic-Palette?
 
-Öffne Einstellungen → Markenfarben im Admin → Farbquelle. Wähle WordPress / Site Editor, Elementor oder Oxygen Classic und eine Palette, ordne die Markenfarben zu, prüfe die Vorschläge und klicke auf Alle Änderungen speichern. Nur auslesbare Paletten erscheinen. Die ursprüngliche Quellpalette wird nicht verändert. Elementor Pro ist für die globalen Farben aus Elementor Free nicht erforderlich. Oxygen Classic 4.9.8 wird unterstützt; Oxygen 6 ist eine andere Integration. Ein gespeichertes Schema bleibt nach Abschalten der Quelle verfügbar.
+Öffne Einstellungen → Markenfarben im Admin → Farben & Schemas → Farbquelle. Wähle WordPress / Site Editor, Elementor, Oxygen Classic, Breakdance, Oxygen 6+ oder Divi 5 und eine Palette, ordne die Markenfarben zu, prüfe die Vorschläge und klicke auf Alle Änderungen speichern. Nur auslesbare Paletten erscheinen. Die ursprüngliche Quellpalette wird nicht verändert. Elementor Pro ist für die globalen Farben aus Elementor Free nicht erforderlich. Oxygen Classic 4.9.8 wird unterstützt; Oxygen 6+ hat einen eigenen Provider. Breakdance und Oxygen 6+ liefern gespeicherte Farbvariablen und ältere globale Paletten. Divi 5 liefert aktive gespeicherte globale Farben und Farbvariablen des Divi-Themes einschließlich Child-Themes. Nur deckende Einzelfarben; keine dynamischen, responsiven oder teiltransparenten Werte und keine Verläufe. Ein gespeichertes Schema bleibt nach Abschalten der Quelle verfügbar.
 
 ## Sichtbarkeit der Umgebung
 
@@ -302,3 +302,10 @@ Branding, Bilder und persönliche Farben bleiben erhalten. Temporäres Undo und 
 ### Welche nativen Paletten und Builder-Farben stehen zur Verfügung?
 
 WordPress / Website-Editor liest Theme-Farben, eigene globale Paletten und Core-Standardfarben. Elementor Free liefert Systemfarben und eigene Farben aus dem aktiven Kit. Oxygen Classic 4.x liefert benannte globale Farbsets. Quellen werden nur gelesen und je Website getrennt; teiltransparente oder dynamische Farbausdrücke entfallen.
+
+
+## Bearbeiten und Wiederherstellen
+
+Tabwechsel erhalten einen gemeinsamen Entwurf. Änderungen werden erst beim Speichern wirksam. Nutze **Änderungen prüfen** vor dem Speichern und einzelne Rücksetzknöpfe für Standardwerte im Entwurf. Nach versehentlichem Neuladen lässt sich die Tab-Sicherung prüfen und ausdrücklich wiederherstellen; bei neuerer Serverrevision bleiben Exportieren oder Verwerfen. Eine geänderte Netzwerkvorlage ersetzt lokales Branding nie automatisch.
+
+[Alle fünf Einstellungs-Tabs kennenlernen](https://github.com/deckerweb/brand-admin-schemes/wiki/Settings-Deutsch)

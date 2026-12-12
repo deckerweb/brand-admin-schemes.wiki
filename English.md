@@ -4,12 +4,19 @@
 
 [Deutsch](https://github.com/deckerweb/brand-admin-schemes/wiki/Deutsch) · [Home](https://github.com/deckerweb/brand-admin-schemes/wiki)
 
-A practical guide to Brand Admin Schemes 1.2.0. Use the contents below to jump to a setting.
+A practical guide to Brand Admin Schemes 1.3.0. Use the contents below to jump to a setting.
 
 Requires WordPress 6.4+ and PHP 8.1+. Includes Library 1.3.0 and Updater 2.4.0.
 
 
-![Brand colors and available source palettes](https://raw.githubusercontent.com/deckerweb/brand-admin-schemes/main/docs/screenshots/overview-en.png)
+![Brand colors and available source palettes](https://raw.githubusercontent.com/deckerweb/brand-admin-schemes/main/docs/screenshots/settings-colors-en.png)
+
+## Settings tabs
+
+Use **Colors & schemes**, **Admin & toolbar**, **Login**, **Browser tabs**, and **Templates & history**. Changing tabs retains your draft; **Save all changes** applies every tab. Login controls sit beside their preview, with optional settings in expandable groups. Import/export and network templates are in Templates & history; network template management remains in Network Admin.
+
+Breakdance 3+, Oxygen 6+ and Divi 5 read saved solid colors without changing their source. Divi currently supports the active Divi 5 theme and child themes. Dynamic references, transparency, responsive values and gradients are omitted.
+
 
 ## Contents
 
@@ -193,4 +200,9 @@ Network activation makes BAS available across the network. Branding and personal
 
 Use [Issues](https://github.com/deckerweb/brand-admin-schemes/issues) for bugs and [Discussions](https://github.com/deckerweb/brand-admin-schemes/discussions) for questions. Report vulnerabilities [privately](https://github.com/deckerweb/brand-admin-schemes/security/advisories/new); see the [security policy](https://github.com/deckerweb/brand-admin-schemes/security/policy).
 
-This is an unpublished test version. See the [palette provider guide](https://github.com/deckerweb/brand-admin-schemes/blob/main/docs/PROVIDERS.md).
+See the [palette provider guide](https://github.com/deckerweb/brand-admin-schemes/blob/main/docs/PROVIDERS.md).
+
+
+## Settings at a glance
+
+[Settings at a glance](https://github.com/deckerweb/brand-admin-schemes/wiki/Settings-English)
